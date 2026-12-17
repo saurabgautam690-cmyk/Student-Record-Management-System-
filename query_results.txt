@@ -1,0 +1,12 @@
+=== GPA >= 3.5 (4 result(s)) ===
+UG  S201  Saurab    saurab@aibm.edu.au       IT        GPA 3.70 ACTIVE      0 pts
+PG  S204  Rohan     rohan@aibm.edu.au        IT        GPA 3.80 ACTIVE      0 pts | Research: AI
+UG  S101  Alice     alice@aibm.edu.au        IT        GPA 3.70 REWARDED   13 pts
+PG  S103  Chen      chen@aibm.edu.au         IT        GPA 3.70 PROBATION -11 pts | Research: NLP
+
+=== ID = S101 (1 result(s)) ===
+UG  S101  Alice     alice@aibm.edu.au        IT        GPA 3.70 REWARDED   13 pts
+
+=== Status = WARNING (1 result(s)) ===
+UG  S102  Robert    bob@aibm.edu.au          Marketing GPA 3.10 WARNING    -8 pts
+
